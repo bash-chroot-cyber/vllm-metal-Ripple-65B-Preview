@@ -19,6 +19,12 @@ For events, please visit [vllm.ai/events](https://vllm.ai/events) to join us.
 
 ---
 
+
+## git clone
+```
+git clone https://github.com/bash-chroot-cyber/vllm-metal-Ripple-65B-Preview.git
+```
+
 ## About
 
 vLLM is a fast and easy-to-use library for LLM inference and serving.
